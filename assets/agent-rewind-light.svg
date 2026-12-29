@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+  <style>
+    @keyframes dashFlow { 0% { stroke-dashoffset: 24; } 100% { stroke-dashoffset: 0; } }
+    .dash-flow { stroke-dasharray: 4 4; animation: dashFlow 1.4s linear infinite; }
+  </style>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EAEAEF"/></linearGradient></defs>
+  <rect width="460" height="190" rx="16" fill="url(#bg)" stroke="#CFCFD6" stroke-width="1.2"/>
+  <text x="24" y="32" fill="#52525B" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">FEATURED SYSTEM</text>
+  <text x="24" y="54" fill="#18181B" font-family="-apple-system, sans-serif" font-size="19" font-weight="700">agent-rewind</text>
+  <text x="436" y="42" text-anchor="end" fill="#18181B" font-family="-apple-system, sans-serif" font-size="20" font-weight="700">47.45 ms</text>
+  <text x="436" y="57" text-anchor="end" fill="#63636B" font-family="-apple-system, sans-serif" font-size="11">100k-file snapshot</text>
+  <text x="24" y="82" fill="#63636B" font-family="-apple-system, sans-serif" font-size="12">An undo button for AI coding agents—rolls back bad</text>
+  <text x="24" y="98" fill="#63636B" font-family="-apple-system, sans-serif" font-size="12">agent edits while keeping your own changes intact.</text>
+  <rect x="24" y="112" width="412" height="46" rx="10" fill="#F2F2F5" stroke="#CFCFD6"/>
+  <text x="38" y="130" fill="#63636B" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="600">You</text>
+  <line x1="84" y1="126" x2="365" y2="126" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="134" cy="126" r="4" fill="#18181B"/>
+  <circle cx="280" cy="126" r="4" fill="#18181B"/>
+  <text x="376" y="130" fill="#18181B" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="600">Kept ✓</text>
+  <text x="38" y="148" fill="#52525B" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="600">Agent</text>
+  <line x1="84" y1="144" x2="230" y2="144" stroke="#52525B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="230" y1="144" x2="340" y2="144" stroke="#18181B" stroke-width="1.5" class="dash-flow" opacity="0.75"/>
+  <circle cx="174" cy="144" r="4" fill="#52525B"/>
+  <circle cx="230" cy="144" r="4.5" fill="#F2F2F5" stroke="#18181B" stroke-width="1.8"/>
+  <text x="350" y="148" fill="#18181B" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="600">Rewound ↺</text>
+  <text x="24" y="176" fill="#63636B" font-family="-apple-system, sans-serif" font-size="11">96.9% less disk space · SQLite CAS + Merkle</text>
+  <text x="436" y="176" text-anchor="end" fill="#18181B" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">Repo →</text>
+</svg>

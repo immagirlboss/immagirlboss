@@ -1,63 +1,7 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img alt="Akbota Kengeskhan — AI agents that can act and undo safely" src="./assets/hero-light.svg" width="100%">
-</picture>
-
-<br>
-
-### Selected Systems
-
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <a href="https://github.com/immagirlboss/agent-rewind">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-rewind-dark.svg">
-          <img alt="agent-rewind: 47.45 ms 100k-file snapshot, 96.9% less disk space" src="./assets/agent-rewind-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="42%" valign="top">
-      <a href="https://github.com/immagirlboss/knowing-vs-acting">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/knowing-vs-acting-dark.svg">
-          <img alt="Knowing vs. Acting: 864 safety trials" src="./assets/knowing-vs-acting-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="42%" valign="top">
-      <a href="https://github.com/immagirlboss/robot-policy-replay">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/robot-policy-dark.svg">
-          <img alt="robot-policy-replay: Hard Stop vs Safe Fallback" src="./assets/robot-policy-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="58%" valign="top">
-      <p><strong>Applied AI &amp; ML</strong></p>
-      <ul>
-        <li><a href="https://github.com/immagirlboss/rlhf-walker"><strong>rlhf-walker</strong></a> — End-to-end RLHF teaching a 2D robot to walk from human preferences (PPO · PyTorch)</li>
-        <li><a href="https://github.com/immagirlboss/me-neural-network"><strong>me-neural-network</strong></a> — Digital twin trained on my writing &amp; Spotify taste over Qwen2.5 (LoRA · FAISS)</li>
-        <li><a href="https://github.com/immagirlboss/mange-lens"><strong>mange-lens</strong></a> — OCR + context-aware manga dialogue extraction &amp; translation (MangaLens)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-### More Engineering
-
-| Project | What it does |
-| :--- | :--- |
-| [**vrify**](https://github.com/immagirlboss/vrify) | Capture, validate, and save structured drafts in real time |
-| [**edgelab**](https://github.com/immagirlboss/edgelab) | Edge frame queuing, job scheduling, and outcome comparison |
-| [**ryoiki-tenkai**](https://github.com/immagirlboss/ryoiki-tenkai) | MediaPipe hand-sign classifier driving a 15k-particle VFX engine |
-| [**whitebox-know-vs-act**](https://github.com/immagirlboss/whitebox-know-vs-act) | White-box activation probing for LLM policy compliance |
-
----
-
-<sub>**Also built:** <a href="https://github.com/Sofiia-Bilyk/ReWear">ReWear</a> · <a href="https://github.com/immagirlboss/bleach-world">bleach-world</a> · <a href="https://github.com/immagirlboss/ba-restaurant-recs">ba-restaurant-recs</a> · <a href="https://github.com/immagirlboss/tt_analysis">tt_analysis</a> &nbsp;|&nbsp; **Stack:** Python · PyTorch · SQLite · TypeScript &nbsp;|&nbsp; **Portfolio:** <a href="https://immagirlboss.github.io/">immagirlboss.github.io</a></sub>
+<p>
+<a href="https://immagirlboss.github.io/"><img width="100%" alt="Akbota Kengeskhan • AI research and software engineering • Meimei opens my portfolio" src="assets/desktop.svg"></a><img width="100%" alt="ls ~/work" src="assets/work.svg"><a href="https://github.com/immagirlboss/knowing-vs-acting"><img width="100%" alt="knowing-vs-acting — Do models follow the rules they know?" src="assets/knowing-vs-acting.svg"></a><a href="https://github.com/immagirlboss/agent-rewind"><img width="100%" alt="agent-rewind — Snapshots and rollback for AI agents." src="assets/agent-rewind.svg"></a><a href="https://github.com/immagirlboss/whitebox-know-vs-act"><img width="100%" alt="whitebox-know-vs-act — Tracing policy decisions in model activations." src="assets/whitebox-know-vs-act.svg"></a><a href="https://github.com/immagirlboss/vrify"><img width="100%" alt="vrify — Live validation for structured drafts." src="assets/vrify.svg"></a><img width="100%" alt="ls ~/side-quests" src="assets/quests.svg"><a href="https://github.com/immagirlboss/ryoiki-tenkai"><img width="100%" alt="ryoiki-tenkai — Domain Expansion with 15,000 particles." src="assets/ryoiki-tenkai.svg"></a><a href="https://github.com/immagirlboss/mange-lens"><img width="100%" alt="MangaLens — Manga translation with context." src="assets/mange-lens.svg"></a><a href="https://github.com/immagirlboss/me-neural-network"><img width="100%" alt="me-neural-network — My digital twin inherited my Spotify taste." src="assets/me-neural-network.svg"></a>
+</p><details><summary><code>  ~ ❯ ls ~/archive</code></summary><p>
+<a href="https://github.com/immagirlboss/rlhf-walker"><img width="100%" alt="rlhf-walker — Learning to walk from human feedback." src="assets/rlhf-walker.svg"></a><a href="https://github.com/immagirlboss/robot-policy-replay"><img width="100%" alt="robot-policy-replay — Comparing hard stops and fallback policies." src="assets/robot-policy-replay.svg"></a><a href="https://github.com/immagirlboss/edgelab"><img width="100%" alt="edgelab — Edge scheduling and frame queues." src="assets/edgelab.svg"></a><a href="https://github.com/Sofiia-Bilyk/ReWear"><img width="100%" alt="ReWear — ReWear" src="assets/ReWear.svg"></a><a href="https://github.com/immagirlboss/bleach-world"><img width="100%" alt="bleach-world — Bleach World" src="assets/bleach-world.svg"></a><a href="https://github.com/immagirlboss/ba-restaurant-recs"><img width="100%" alt="ba-restaurant-recs — Restaurant recommendations" src="assets/ba-restaurant-recs.svg"></a><a href="https://github.com/immagirlboss/tt_analysis"><img width="100%" alt="tt_analysis — Analysis" src="assets/tt_analysis.svg"></a>
+</p></details><p>
+<img width="100%" alt="Contact links" src="assets/connect.svg"><a href="https://immagirlboss.github.io/"><img width="33%" alt="Portfolio" src="assets/portfolio.svg"></a><a href="https://www.linkedin.com/in/akbota-kengeskhan/"><img width="33%" alt="LinkedIn" src="assets/linkedin.svg"></a><a href="mailto:akbota@uni.minerva.edu"><img width="33%" alt="Email" src="assets/contact.svg"></a><img width="100%" alt="Shell prompt" src="assets/prompt.svg">
+</p>
